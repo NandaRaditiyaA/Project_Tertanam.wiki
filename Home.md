@@ -2,4 +2,4 @@
 
 ## Sketsa Arduino Penyiraman Otomatis
 
-![](images/Sketsa%20Tertanam.jpg)
+https://github.com/NandaRaditiyaA/Project_Tertanam/blob/main/Sketsa%20Fix.jpg
